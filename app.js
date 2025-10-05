@@ -50,7 +50,7 @@ function eliminarTarea(){
     let numero = parseInt(prompt(lista + "\nQue numero de tarea quieres eliminar:"));
 
     if(numero > 0 && numero <= tareas.length){
-        let tareaEliminada = tareas.splice(numero - 1, 1); // elimina la tarea del arreglo
+        let tareaEliminada = tareas.splice(numero - 1, 1); 
         alert(`La tarea numero "${tareaEliminada[0].nombre}" fue eliminada.`);
     } else {
         alert("Número de tarea inválido.");
@@ -118,3 +118,4 @@ function iniciarPrograma(){
 
 //Iniciar programa
 iniciarPrograma();
+
